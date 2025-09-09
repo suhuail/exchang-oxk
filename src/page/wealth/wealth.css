@@ -1,0 +1,65 @@
+/* 理财、矿机头部样式 */
+.financial-background{
+    background:#0D0E13 url("../../assets/newImages/financial-background.jpg") no-repeat center;
+    height: 280px;
+    padding:40px 0;
+  }
+
+.miner-background{
+    background:#0D0E13 url("../../assets/newImages/mine-background.jpg") no-repeat center;
+    height: 280px;
+    padding:40px 0;
+}
+
+.wealth-background{
+    background-color:#0c0e12;
+    padding:40px 0;
+  }
+  
+  .wealth-header{
+      display:flex;
+      justify-content:space-between;
+  }
+  
+  .wealth-left{
+      margin-top:25px;
+  }
+  
+  .wealth-left>h3{ 
+      font-size:40px;   
+      margin:10px 0 0 0;
+  }
+  
+  .wealth-left>p{
+      color:#B7BDC6;
+      font-size:18px;
+      margin-top:8px;
+  }
+  
+  .wealth-right{
+      display:flex;
+      justify-content: space-around;    
+      color:white;
+      border:1px solid #fafafa;
+      padding:10px 0 20px 0;
+      border-radius:4px;
+  }
+  
+  .wealth-right>div{
+    margin:0 20px;
+  }
+  
+  .wealth-right>div>p{
+      line-height:30px;
+  }
+  
+  .wealth-right>div>a{
+    display:inline-block;
+    margin-top:25px;
+    text-decoration:underline;
+    cursor: pointer;
+  }
+  
+  .wealth-right>div>button{
+      margin-top:20px;
+  }

@@ -1,0 +1,220 @@
+/*! CSS Used from: Embedded */
+main {
+  display: block;
+}
+/*! CSS Used from: Embedded */
+:focus {
+  outline: 0px;
+}
+* {
+  box-sizing: border-box;
+}
+::-webkit-scrollbar {
+  background-color: rgb(255, 255, 255);
+  width: 8px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgb(183, 189, 198);
+  border-radius: 8px;
+}
+/*! CSS Used from: Embedded */
+.css-108ucgm {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  width: 100%;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+/*! CSS Used from: Embedded */
+.css-16kn2us {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  max-width: 1200px;
+  width: 100%;
+}
+/*! CSS Used from: Embedded */
+.css-yyvsvt {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  display: -webkit-box;
+  display: -webkit-flex;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-flex-direction: column;
+  -ms-flex-direction: column;
+  flex-direction: column;
+  -webkit-align-items: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+/*! CSS Used from: Embedded */
+.binance-row {
+  display: flex;
+  -webkit-box-orient: horizontal;
+  -webkit-box-direction: normal;
+  flex-flow: row wrap;
+}
+.binance-row::before,
+.binance-row::after {
+  display: flex;
+}
+.binance-col {
+  position: relative;
+  max-width: 100%;
+  min-height: 1px;
+}
+/*! CSS Used from: Embedded */
+.css-5oj4n {
+  box-sizing: border-box;
+  margin: 0px;
+  min-width: 0px;
+  display: flex;
+  overflow: hidden;
+  -webkit-box-align: center;
+  align-items: center;
+  flex: 1 1 0%;
+  flex-direction: column;
+}
+.css-dm9859 {
+  box-sizing: border-box;
+  margin: 0px;
+  min-width: 0px;
+  width: 100%;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+.css-fln6j0 {
+  box-sizing: border-box;
+  margin: 0px;
+  min-width: 0px;
+  display: flex;
+  -webkit-box-pack: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  align-items: center;
+  width: 334px;
+  height: 224px;
+  max-width: 100%;
+}
+.css-4tar7t {
+  box-sizing: border-box;
+  margin: 0px;
+  min-width: 0px;
+  display: flex;
+  width: 30px;
+  height: 30px;
+  -webkit-box-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+}
+.css-2bc2yz {
+  box-sizing: border-box;
+  margin: 0px;
+  min-width: 0px;
+  background-color: rgb(240, 185, 11);
+  height: 100%;
+  width: 3px;
+  animation: 1.2s ease-in-out -0.3s infinite normal none running animation-hqgv56;
+}
+.css-i6pav4 {
+  box-sizing: border-box;
+  margin: 0px;
+  min-width: 0px;
+  background-color: rgb(240, 185, 11);
+  height: 100%;
+  width: 3px;
+  animation: 1.2s ease-in-out -0.2s infinite normal none running animation-hqgv56;
+}
+.css-o1uf9l {
+  box-sizing: border-box;
+  margin: 0px;
+  min-width: 0px;
+  background-color: rgb(240, 185, 11);
+  height: 100%;
+  width: 3px;
+  animation: 1.2s ease-in-out -0.1s infinite normal none running animation-hqgv56;
+}
+.css-14jhrrk {
+  box-sizing: border-box;
+  margin: 0px;
+  min-width: 0px;
+  background-color: rgb(240, 185, 11);
+  height: 100%;
+  width: 3px;
+  animation: 1.2s ease-in-out 0s infinite normal none running animation-hqgv56;
+}
+/*! CSS Used from: Embedded */
+.css-4tar7t {
+  box-sizing: border-box;
+  margin: 0px;
+  min-width: 0px;
+  display: flex;
+  width: 30px;
+  height: 30px;
+  -webkit-box-align: center;
+  align-items: center;
+  -webkit-box-pack: justify;
+  justify-content: space-between;
+}
+.css-2bc2yz {
+  box-sizing: border-box;
+  margin: 0px;
+  min-width: 0px;
+  background-color: rgb(240, 185, 11);
+  height: 100%;
+  width: 3px;
+  animation: 1.2s ease-in-out -0.3s infinite normal none running animation-hqgv56;
+}
+.css-i6pav4 {
+  box-sizing: border-box;
+  margin: 0px;
+  min-width: 0px;
+  background-color: rgb(240, 185, 11);
+  height: 100%;
+  width: 3px;
+  animation: 1.2s ease-in-out -0.2s infinite normal none running animation-hqgv56;
+}
+.css-o1uf9l {
+  box-sizing: border-box;
+  margin: 0px;
+  min-width: 0px;
+  background-color: rgb(240, 185, 11);
+  height: 100%;
+  width: 3px;
+  animation: 1.2s ease-in-out -0.1s infinite normal none running animation-hqgv56;
+}
+.css-14jhrrk {
+  box-sizing: border-box;
+  margin: 0px;
+  min-width: 0px;
+  background-color: rgb(240, 185, 11);
+  height: 100%;
+  width: 3px;
+  animation: 1.2s ease-in-out 0s infinite normal none running animation-hqgv56;
+}
+@keyframes animation-hqgv56 {
+  0%,
+  40%,
+  100% {
+    transform: scaleY(0.4);
+  }
+
+  20% {
+    transform: scaleY(1);
+  }
+}

@@ -1,0 +1,8 @@
+<svg width="48" height="60" viewBox="0 0 48 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M10.5 30H31" stroke="#EDEEF4" stroke-width="3" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M10.5 43H22" stroke="#EDEEF4" stroke-width="3" stroke-linecap="round" stroke-linejoin="bevel"/>
+<circle cx="35.5" cy="47.5" r="11" stroke="#EDEEF4" stroke-width="3"/>
+<path d="M36 42V49M36 53V52.5" stroke="#EDEEF4" stroke-width="3" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M27 56H3.5C2.39543 56 1.5 55.1046 1.5 54V4C1.5 2.89543 2.39543 2 3.5 2H42C43.1046 2 44 2.89543 44 4V41" stroke="#EDEEF4" stroke-width="3" stroke-linecap="round" stroke-linejoin="bevel"/>
+<path d="M10 17H35" stroke="#EDEEF4" stroke-width="3" stroke-linecap="round" stroke-linejoin="bevel"/>
+</svg>

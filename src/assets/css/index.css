@@ -1,0 +1,393 @@
+body {
+  background: #fafafa !important;
+  padding: 0;
+  margin: 0;
+}
+
+.Main {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+}
+
+.M1 {
+  display: flex;
+  flex-direction: column;
+  height: 500px;
+  width: 1200px;
+}
+
+.home-bg-main {
+  background: url("/image/pic10.png") no-repeat;
+  fixed: center;
+  background-size: 1304px 500px;
+}
+
+.M1-c {
+  padding-right: 24px;
+  padding-top: 90px;
+  padding-bottom: 72px;
+}
+
+.M1-c-font1 {
+  font-size: 48px;
+  color: #000000;
+}
+
+.M1-c-font2 {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  font-size: 16px;
+  margin-top: 16px;
+  color: #474D57;
+  font-weight: 400;
+}
+
+.btn {
+  margin-top: 20px;
+  background: #35b4fc;
+  border-radius: 4px 4px;
+  color: #000000;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  height: 44px;
+  padding: 0px 0;
+  -webkit-transition: all 0.25s;
+  transition: all 0.25s;
+  width: 200px;
+  border: none;
+}
+
+.btnbuy {
+  background: #eaecef;
+  border-radius: 4px 4px;
+  color: #000000;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  height: 36px;
+  padding: 0px 0;
+  -webkit-transition: all 0.25s;
+  transition: all 0.25s;
+  width: 64px;
+  border: none;
+}
+
+.M2 {
+  display: flex;
+  flex-direction: row;
+  height: 200px;
+  width: 1200px;
+}
+
+.M2BG {
+  background: white;
+  border-radius: 10px 10px 0 0;
+}
+
+.picElem {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  height: 158px;
+}
+
+.element-style1 {
+  display: flex;
+  flex-direction: column;
+  background: url('/image/pic02.png') no-repeat;
+  background-size: 100%;
+}
+
+.element-style2 {
+  display: flex;
+  flex-direction: column;
+  background: url('/image/pic02.png') no-repeat;
+  background-size: 100%;
+}
+
+.element-style3 {
+  display: flex;
+  flex-direction: column;
+  background: url('/image/pic03.png') no-repeat;
+  background-size: 100%;
+}
+
+.element-style4 {
+  display: flex;
+  flex-direction: column;
+  background: url('/image/pic04.png') no-repeat;
+  background-size: 100%;
+}
+
+
+
+.logo-img1 {
+  display: inline-block;
+  height: 22px;
+  width: 80px;
+  margin-top: 20px;
+  margin-left: 20px;
+  background-image: url('/image/logo-w.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  vertical-align: middle;
+}
+
+.itemMargin {
+  margin-top: 20px;
+  margin-left: 20px;
+}
+
+.M2font1 {
+  font-size: 32px;
+  color: #fff;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+
+.M2font2 {
+  font-size: 10px;
+  color: #ecedeb;
+  margin-top: 15px;
+  margin-left: 20px;
+  margin-right: 50px;
+  margin-bottom: 20px;
+}
+
+.M3 {
+  display: flex;
+  flex-direction: row;
+  height: 50px;
+  width: 1200px;
+  background: white;
+}
+
+.M3_c1 {
+  display: flex;
+  flex-direction: row;
+  height: 50px;
+  width: 100%;
+  margin-top: 0px;
+}
+
+.imgLaba {
+  display: inline-block;
+  height: 24px;
+  width: 24px;
+  margin-right: 20px;
+}
+
+.M3font1 {
+  font-size: 14px;
+  color: #858e9c;
+}
+
+.css-1w66k1s {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  color: #707A8A;
+  width: 20px;
+  height: 20px;
+  font-size: 20px;
+  fill: #1E2329;
+  fill: #707A8A;
+  margin-right: 8px;
+  -webkit-flex: none;
+  -ms-flex: none;
+  flex: none;
+  width: 1em;
+  height: 1em;
+}
+
+.M3font2 {
+  font-size: 32px;
+  color: #000000;
+}
+
+.flexCloume {
+  display: flex;
+  flex-direction: column;
+}
+
+.flexRow {
+  display: flex;
+  flex-direction: row;
+}
+
+.M4 {
+  display: flex;
+  flex-direction: column;
+  height: 500px;
+  width: 1200px;
+}
+
+.M4bg {
+  background: white;
+}
+
+.M4font1 {
+  font-size: 14px;
+  color: #858e9c;
+  margin-right: 150px;
+}
+
+.M4font2 {
+  font-size: 20px;
+  color: #858e9c;
+  margin-right: 150px;
+  margin-right: 5px;
+}
+
+.M4font3 {
+  font-size: 20px;
+  color: #000000;
+  margin-right: 150px;
+  margin-right: 5px;
+}
+
+.biimg {
+  display: inline-block;
+  height: auto;
+  width: 22;
+  background-image: url('/image/logo-w.png');
+  background-repeat: no-repeat;
+  background-size: 100%;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+
+.css-1eopj5b {
+  box-sizing: border-box;
+  margin: 0;
+  min-width: 0;
+  color: currentColor;
+  width: 24px;
+  height: 24px;
+  font-size: 24px;
+  fill: #1E2329;
+  fill: currentColor;
+  margin-left: 4px;
+  width: 1em;
+  height: 1em;
+}
+
+.A1200 {
+  margin: auto;
+  width: 1200PX;
+}
+
+.imgico03 {
+  display: inline-block;
+  height: auto;
+  width: 38px;
+  background-image: url('../image/ico03.png');
+  background-repeat: no-repeat;
+  background-size: 100%;
+  vertical-align: middle;
+  margin-right: 21px;
+}
+
+.imgico04 {
+  display: inline-block;
+  height: auto;
+  width: 33px;
+  background-image: url('../image/ico04.png');
+  background-repeat: no-repeat;
+  background-size: 100%;
+  vertical-align: middle;
+  margin-right: 21px;
+}
+
+.imgico05 {
+  display: inline-block;
+  height: auto;
+  width: 33px;
+  background-image: url('../image/ico05.png');
+  background-repeat: no-repeat;
+  background-size: 100%;
+  vertical-align: middle;
+  margin-right: 21px;
+}
+
+.imgico03font {
+  font-size: 24px;
+  color: #000000;
+}
+
+.imgico03font1 {
+  font-size: 19px;
+  color: #858e9c;
+}
+
+.imgico09 {
+  display: inline-block;
+  height: auto;
+  width: 715px;
+  background-image: url('../image/pic09.png');
+  background-repeat: no-repeat;
+  background-size: 100%;
+  vertical-align: middle;
+  height: auto;
+  margin-right: 21px;
+}
+
+.imgicodapple {
+  display: inline-block;
+  height: auto;
+  width: 140px;
+  background-image: url('../image/d-s.png');
+  background-repeat: no-repeat;
+  background-size: 100%;
+  vertical-align: middle;
+  margin-right: 20px;
+}
+
+.imggoogle {
+  display: inline-block;
+  height: auto;
+  width: 140px;
+  background-image: url('../image/d-g2.png');
+  background-repeat: no-repeat;
+  background-size: 100%;
+  vertical-align: middle;
+  margin-right: 21px;
+}
+
+.imag01 {
+  background-color: transparent;
+  background-image: url("../image/pic01.png");
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-position: center center;
+}
+
+.imag02 {
+  background-color: transparent;
+  background-image: url("../image/pic02.png");
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-position: center center;
+}
+
+.imag03 {
+  background-color: transparent;
+  background-image: url("../image/pic03.png");
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-position: center center;
+}
+
+.imag04 {
+  background-color: transparent;
+  background-image: url("../image/pic04.png");
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-position: center center;
+}
+
+/*# sourceMappingURL=index.css.map */

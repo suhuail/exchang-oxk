@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist.zip
+HotCoin_Pro
+HotCoin_Pro.zip
+HoTcoonpro
+HoTcoonpro.zip
+
+.idea/modules.xml
+.idea/vcs.xml
+.idea/vue-pc-exchange.iml
+.idea/inspectionProfiles/Project_Default.xml
